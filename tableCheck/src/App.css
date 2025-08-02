@@ -1,0 +1,64 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* container lets the table scroll horizontally on small screens */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* basic table look & feel */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* optional title for accessibility */
+.user-table caption {
+  text-align: left;
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding: 0.5rem 0;
+}
+
+/* header cells */
+.user-table thead {
+  background: #f2f2f2;
+}
+
+.user-table th,
+.user-table td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+/* subtle zebra striping */
+.user-table tbody tr:nth-child(odd) {
+  background: #fafafa;
+}
+
+/* dark‑mode support (optional) */
+@media (prefers-color-scheme: dark) {
+  .user-table {
+    color: #e6e6e6;
+  }
+
+  .user-table th,
+  .user-table td {
+    border-color: #444;
+  }
+
+  .user-table thead {
+    background: #333;
+  }
+
+  .user-table tbody tr:nth-child(odd) {
+    background: #262626;
+  }
+}
